@@ -10,7 +10,7 @@ Read [OVERVIEW.md](OVERVIEW.md) for what it does, requirements and limits, and [
 paseo plugin add git:KiraPC/paseo-container-workspaces
 ```
 
-Needs macOS, Docker and Paseo 0.22.3 or newer.
+Requires Docker and Paseo 0.22.3 or newer. Tested on macOS with Docker Desktop. Linux hosts have not been tested, and native Windows is not supported; see the [roadmap](#roadmap).
 
 ## What it does
 
@@ -50,6 +50,14 @@ An image that would recreate a container is prepared before the old container is
 - The shared container's files and home folder are kept when no workspace uses it any more; remove it with Delete in the settings page.
 - Turning off or changing mode uses the turn-off setting at that moment; startup recovery always stops kept containers of active workspaces and never deletes them, even if you later choose Delete.
 - The plugin is not a security boundary. See OVERVIEW.md.
+
+## Roadmap
+
+No dates yet.
+
+- **Linux hosts:** test and fix what is needed. Nothing blocks them today, but they have never been tried.
+- **Windows through WSL:** test with Paseo and the agents running inside WSL, where the plugin sees a Linux host.
+- **Native Windows:** needs path translation between the host and the container (they share the same paths today), launch scripts for Windows shells, and another way to choose the container user.
 
 ## Development
 
