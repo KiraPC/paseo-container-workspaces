@@ -1,0 +1,10 @@
+{
+  "id": "container-workspaces",
+  "name": "Container Workspaces",
+  "description": "Run each workspace's commands in its own container, while your agents stay on the host.",
+  "icon": "assets/icon.png",
+  "media": ["assets/cover.png", "assets/images.png", "assets/containers.png"],
+  "requirements": {
+    "paseo": ">=0.22.3"
+  }
+}
